@@ -1,0 +1,53 @@
+{
+        "game": "Magic",
+        "cards": {
+                "ECL 0054": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0065": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0121": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0130": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0150": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0215": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0229": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0249": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0266": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0294": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0332": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0334": {
+                        "count": 1,
+                        "foil": 0
+                }
+        }
+}

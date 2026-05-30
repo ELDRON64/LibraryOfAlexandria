@@ -1,0 +1,950 @@
+{
+        "BLB 0001": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0003": {
+                "count": 6,
+                "foil": 1
+        },
+        "BLB 0004": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0005": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0007": {
+                "count": 6,
+                "foil": 0
+        },
+        "BLB 0008": {
+                "count": 6,
+                "foil": 1
+        },
+        "BLB 0009": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0010": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0013": {
+                "count": 4,
+                "foil": 1
+        },
+        "BLB 0014": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0015": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0016": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0017": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0018": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0020": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0021": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0022": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0023": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0024": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0025": {
+                "count": 9,
+                "foil": 0
+        },
+        "BLB 0026": {
+                "count": 8,
+                "foil": 0
+        },
+        "BLB 0027": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0028": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0030": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0031": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0032": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0033": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0034": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0035": {
+                "count": 7,
+                "foil": 0
+        },
+        "BLB 0037": {
+                "count": 8,
+                "foil": 0
+        },
+        "BLB 0038": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0039": {
+                "count": 6,
+                "foil": 2
+        },
+        "BLB 0042": {
+                "count": 7,
+                "foil": 1
+        },
+        "BLB 0044": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0045": {
+                "count": 5,
+                "foil": 1
+        },
+        "BLB 0046": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0047": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0048": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0049": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0050": {
+                "count": 7,
+                "foil": 2
+        },
+        "BLB 0051": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0052": {
+                "count": 6,
+                "foil": 1
+        },
+        "BLB 0053": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0055": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0056": {
+                "count": 6,
+                "foil": 0
+        },
+        "BLB 0057": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0058": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0059": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0060": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0061": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0062": {
+                "count": 6,
+                "foil": 0
+        },
+        "BLB 0064": {
+                "count": 10,
+                "foil": 1
+        },
+        "BLB 0065": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0067": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0068": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0069": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0070": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0071": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0072": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0073": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0074": {
+                "count": 3,
+                "foil": 1
+        },
+        "BLB 0076": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0077": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0079": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0080": {
+                "count": 8,
+                "foil": 0
+        },
+        "BLB 0082": {
+                "count": 6,
+                "foil": 0
+        },
+        "BLB 0083": {
+                "count": 4,
+                "foil": 1
+        },
+        "BLB 0084": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0085": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0087": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0089": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0090": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0091": {
+                "count": 6,
+                "foil": 2
+        },
+        "BLB 0092": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0093": {
+                "count": 6,
+                "foil": 2
+        },
+        "BLB 0094": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0095": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0096": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0097": {
+                "count": 4,
+                "foil": 1
+        },
+        "BLB 0098": {
+                "count": 5,
+                "foil": 1
+        },
+        "BLB 0099": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0101": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0102": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0104": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0105": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0106": {
+                "count": 6,
+                "foil": 1
+        },
+        "BLB 0107": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0108": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0109": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0110": {
+                "count": 6,
+                "foil": 1
+        },
+        "BLB 0111": {
+                "count": 1,
+                "foil": 1
+        },
+        "BLB 0113": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0114": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0115": {
+                "count": 7,
+                "foil": 0
+        },
+        "BLB 0116": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0117": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0118": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0119": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0120": {
+                "count": 4,
+                "foil": 1
+        },
+        "BLB 0121": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0122": {
+                "count": 7,
+                "foil": 0
+        },
+        "BLB 0123": {
+                "count": 8,
+                "foil": 1
+        },
+        "BLB 0124": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0125": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0127": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0128": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0129": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0130": {
+                "count": 5,
+                "foil": 1
+        },
+        "BLB 0131": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0132": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0134": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0135": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0136": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0137": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0138": {
+                "count": 2,
+                "foil": 1
+        },
+        "BLB 0140": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0141": {
+                "count": 4,
+                "foil": 1
+        },
+        "BLB 0142": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0143": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0144": {
+                "count": 7,
+                "foil": 2
+        },
+        "BLB 0146": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0147": {
+                "count": 6,
+                "foil": 1
+        },
+        "BLB 0148": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0149": {
+                "count": 6,
+                "foil": 0
+        },
+        "BLB 0150": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0151": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0153": {
+                "count": 5,
+                "foil": 1
+        },
+        "BLB 0154": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0156": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0157": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0158": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0159": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0160": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0161": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0162": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0163": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0164": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0165": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0166": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0167": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0168": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0169": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0170": {
+                "count": 9,
+                "foil": 0
+        },
+        "BLB 0171": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0173": {
+                "count": 2,
+                "foil": 1
+        },
+        "BLB 0174": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0175": {
+                "count": 7,
+                "foil": 0
+        },
+        "BLB 0176": {
+                "count": 6,
+                "foil": 1
+        },
+        "BLB 0177": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0178": {
+                "count": 3,
+                "foil": 1
+        },
+        "BLB 0179": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0181": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0182": {
+                "count": 6,
+                "foil": 1
+        },
+        "BLB 0183": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0184": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0186": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0187": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0188": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0189": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0190": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0192": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0193": {
+                "count": 6,
+                "foil": 0
+        },
+        "BLB 0194": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0195": {
+                "count": 6,
+                "foil": 0
+        },
+        "BLB 0196": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0197": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0198": {
+                "count": 5,
+                "foil": 1
+        },
+        "BLB 0199": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0200": {
+                "count": 8,
+                "foil": 1
+        },
+        "BLB 0201": {
+                "count": 5,
+                "foil": 1
+        },
+        "BLB 0203": {
+                "count": 3,
+                "foil": 1
+        },
+        "BLB 0204": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0206": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0207": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0208": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0209": {
+                "count": 1,
+                "foil": 1
+        },
+        "BLB 0210": {
+                "count": 4,
+                "foil": 1
+        },
+        "BLB 0211": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0212": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0213": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0214": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0216": {
+                "count": 7,
+                "foil": 1
+        },
+        "BLB 0217": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0219": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0220": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0222": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0223": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0225": {
+                "count": 9,
+                "foil": 1
+        },
+        "BLB 0226": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0227": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0229": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0230": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0231": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0232": {
+                "count": 6,
+                "foil": 1
+        },
+        "BLB 0233": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0234": {
+                "count": 7,
+                "foil": 0
+        },
+        "BLB 0235": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0236": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0237": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0238": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0239": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0240": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0241": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0242": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0243": {
+                "count": 7,
+                "foil": 1
+        },
+        "BLB 0244": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0245": {
+                "count": 6,
+                "foil": 0
+        },
+        "BLB 0246": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0247": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0248": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0249": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0250": {
+                "count": 5,
+                "foil": 1
+        },
+        "BLB 0251": {
+                "count": 6,
+                "foil": 1
+        },
+        "BLB 0252": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0253": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0254": {
+                "count": 4,
+                "foil": 1
+        },
+        "BLB 0255": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0256": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0257": {
+                "count": 4,
+                "foil": 1
+        },
+        "BLB 0259": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0260": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0261": {
+                "count": 5,
+                "foil": 0
+        },
+        "BLB 0304": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0305": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0379": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0380": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0387": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0388": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0389": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0390": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0391": {
+                "count": 3,
+                "foil": 0
+        },
+        "BLB 0392": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0393": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0394": {
+                "count": 2,
+                "foil": 0
+        },
+        "BLB 0395": {
+                "count": 1,
+                "foil": 0
+        },
+        "BLB 0396": {
+                "count": 4,
+                "foil": 0
+        },
+        "BLB 0397": {
+                "count": 4,
+                "foil": 0
+        }
+}

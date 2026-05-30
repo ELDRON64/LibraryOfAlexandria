@@ -1,0 +1,21 @@
+{
+        "game": "Magic",
+        "cards": {
+                "BLB 0001": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "BLB 0002": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "BLB 0100": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "BLB 0102": {
+                        "count": 1,
+                        "foil": 0
+                }
+        }
+}

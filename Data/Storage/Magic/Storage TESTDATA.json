@@ -1,0 +1,93 @@
+{
+        "game": "Magic",
+        "cards": {
+                "BLB 0000": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "BLB 0001": {
+                        "count": 3,
+                        "foil": 0
+                },
+                "BLB 0002": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "BLB 0003": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "BLB 0004": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "BLB 0005": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "BLB 0006": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "BLB 0007": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "BLB 0008": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "BLB 0009": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "BLB 0010": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "TBLB 0001": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "TBLB 0002": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "TBLB 0003": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "TBLB 0004": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "TBLB 0005": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "TBLB 0006": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "TBLB 0007": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "TBLB 0008": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "TBLB 0009": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "TBLB 0029": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "TBLB 0030": {
+                        "count": 1,
+                        "foil": 0
+                }
+        }
+}

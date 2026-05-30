@@ -1,0 +1,37 @@
+{
+        "game": "Magic",
+        "cards": {
+                "ECL 0059": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0245": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0315": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "SOS 0013": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "SOS 0030": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "SOS 0091": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "SOS 0257": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "TLA 0006": {
+                        "count": 1,
+                        "foil": 0
+                }
+        }
+}

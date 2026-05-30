@@ -1,0 +1,265 @@
+2 Bastion Enforcer AER 0008
+2 Dawnfeather Eagle AER 0014
+1 Alley Strangler AER 0052
+4 Impeccable Timing AKH 0018
+2 Mighty Leap AKH 0020
+2 Ancient Crab AKH 0040
+1 Angler Drake AKH 0041
+1 Cursed Minotaur AKH 0085
+1 Dune Beetle AKH 0089
+1 Gravedigger AKH 0093
+4 Graceful Cat AKH 0273
+2 Tattered Mummy AKH 0278
+1 Golgari Guildgate DGM 0149
+1 Izzet Guildgate DGM 0151
+1 Orzhov Guildgate DGM 0153
+1 Selesnya Guildgate DGM 0155
+1 Act of Heroism HOU 0001
+1 God-Pharaoh's Faithful HOU 0014
+1 Solitary Camel HOU 0023
+1 Countervailing Winds HOU 0032
+1 Grisly Survivor HOU 0064
+1 Moaning Wall HOU 0072
+1 Scrounger of Souls HOU 0076
+1 Frontline Devastator HOU 0093
+1 Graven Abomination HOU 0162
+1 Manalith HOU 0164
+1 Desert of the True HOU 0174
+1 Farfinder IKO 0002
+1 Coordinated Charge IKO 0006
+1 Drannith Healer IKO 0010
+1 Spontaneous Flight IKO 0033
+1 Stormwild Capridor IKO 0034
+1 Convolute IKO 0045
+1 Gust of Wind IKO 0054
+1 Mystic Subdual IKO 0057
+1 Of One Mind IKO 0060
+1 Blood Curdle IKO 0075
+1 Cavern Whisperer IKO 0079
+1 Corpse Churn IKO 0081
+1 Durable Coilbug IKO 0085
+1 Whisper Squad IKO 0105
+1 Ferocious Tigorilla IKO 0115
+1 Heightened Reflexes IKO 0123
+1 Raking Claws IKO 0131
+1 Reptilian Reflection IKO 0132
+1 Yidaro, Wandering Monster IKO 0141
+1 Bristling Boar IKO 0146
+1 Excavation Mole IKO 0150
+1 Humble Naturalist IKO 0160
+1 Monstrous Step IKO 0166
+1 Ram Through IKO 0170
+1 Vivien, Monsters' Advocate IKO 0175
+1 Proud Wildbonder IKO 0229
+1 Evolving Wilds IKO 0247
+1 Swiftwater Cliffs IKO 0255
+1 Lore Drakkis IKO 0301
+4 Inspired Charge KLD 0020
+1 Nimble Innovator KLD 0058
+2 Essence Extraction KLD 0080
+4 Dawning Angel M20 0011
+2 Glaring Aegis M20 0018
+2 Inspired Charge M20 0024
+2 Inspiring Captain M20 0025
+2 Loyal Pegasus M20 0028
+2 Pacifism M20 0032
+1 Act of Treason M20 0124
+1 Chandra's Outrage M20 0130
+2 Daggersail Aeronaut M20 0133
+1 Fire Elemental M20 0138
+1 Goblin Smuggler M20 0144
+1 Infuriate M20 0145
+1 Maniacal Rage M20 0149
+1 Shock M20 0160
+6 Centaur Courser M20 0168
+3 Healer of the Glade M20 0176
+3 Mammoth Spider M20 0181
+3 Overcome M20 0186
+3 Plummet M20 0188
+3 Rabid Bite M20 0190
+3 Vorstclaw M20 0201
+2 Concordia Pegasus M20 0304
+4 Haazda Officer M20 0305
+2 Ironclad Krovod M20 0308
+4 Prowling Caracal M20 0309
+2 Serra's Guardian M20 0310
+2 Show of Valor M20 0311
+2 Siege Mastodon M20 0312
+2 Trusted Pegasus M20 0314
+1 Engulfing Eruption M20 0328
+2 Fearless Halberdier M20 0329
+2 Goblin Assailant M20 0330
+1 Rubblebelt Recluse M20 0334
+1 Shivan Dragon M20 0335
+1 Volcanic Dragon M20 0336
+3 Aggressive Mammoth M20 0337
+3 Bristling Boar M20 0338
+6 Canopy Spider M20 0339
+3 Frilled Sandwalla M20 0340
+3 Oakenform M20 0341
+3 Prized Unicorn M20 0342
+3 Titanic Growth M20 0343
+3 Woodland Mystic M20 0344
+1 Defiant Strike M21 0015
+1 Makeshift Battalion M21 0026
+1 Riddleform M21 0064
+1 Rookie Mistake M21 0066
+1 Fetid Imp M21 0098
+1 Mind Rot M21 0115
+1 Kinetic Augur M21 0154
+1 Thrill of Possibility M21 0165
+1 Pridemalkin M21 0196
+1 Titanic Growth M21 0210
+1 Dire Fleet Warmonger M21 0217
+1 Temple of Malady M21 0253
+1 Teferi's Protege M21 0295
+1 Containment Priest M21 0314
+1 Malakir Soothsayer OGW 0087
+1 The Binding of the Titans THB 0166
+2 Divine Verdict W17 0001
+4 Glory Seeker W17 0002
+2 Serra Angel W17 0003
+4 Standing Troops W17 0004
+2 Stormfront Pegasus W17 0005
+2 Victory's Herald W17 0006
+1 Air Elemental W17 0007
+2 Coral Merfolk W17 0008
+2 Drag Under W17 0009
+1 Inspiration W17 0010
+2 Sleep Paralysis W17 0011
+1 Sphinx of Magosi W17 0012
+1 Stealer of Secrets W17 0013
+2 Tricks of the Trade W17 0014
+2 Bloodhunter Bat W17 0015
+2 Certain Death W17 0016
+1 Raise Dead W17 0018
+1 Sengir Vampire W17 0019
+2 Untamed Hunger W17 0020
+1 Goring Ceratops XLN 0013
+2 Kinjalli's Caller XLN 0018
+2 Pterodon Knight XLN 0028
+2 Rallying Roar XLN 0030
+2 Raptor Companion XLN 0031
+2 Shining Aerosaur XLN 0036
+2 Slash of Talons XLN 0038
+2 Territorial Hammerskull XLN 0041
+2 Air Elemental XLN 0045
+1 Fleet Swallower XLN 0057
+2 Headwater Sentries XLN 0058
+1 Herald of Secret Streams XLN 0059
+2 Shaper Apprentice XLN 0075
+1 Tempest Caller XLN 0086
+2 Bonded Horncrest XLN 0133
+1 Burning Sun's Avatar XLN 0135
+2 Frenzied Raptor XLN 0146
+2 Lightning Strike XLN 0149
+2 Tilonalli's Knight XLN 0169
+2 Deeproot Warrior XLN 0186
+2 Jade Guardian XLN 0194
+2 Jungle Delver XLN 0195
+2 Kumena's Speaker XLN 0196
+3 River Heralds' Boon XLN 0204
+2 Vineshaper Mystic XLN 0214
+2 Shapers of Nature XLN 0228
+1 Jace, Ingenious Mind-Mage XLN 0280 (foil)
+4 Castaway's Despair XLN 0281
+2 Grasping Current XLN 0282
+3 Jace's Sentinel XLN 0283
+4 Woodland Stream XLN 0284
+1 Huatli, Dinosaur Knight XLN 0285 (foil)
+4 Huatli's Snubhorn XLN 0286
+3 Huatli's Spurring XLN 0287
+2 Sun-Blessed Mount XLN 0288
+4 Stone Quarry XLN 0289
+2 Feather of Flight BLB 0013
+1 Jackdaw Savior BLB 0018
+3 Pileated Provisioner BLB 0025
+2 Rabbit Response BLB 0026
+1 Star Charter BLB 0033
+1 Starfall Invocation BLB 0034
+1 Thistledown Players BLB 0035
+2 Warren Elder BLB 0037
+1 Bellowing Crier BLB 0042
+1 Finch Formation BLB 0050
+3 Into the Flood Maw BLB 0052
+1 Mindwhisker BLB 0060
+2 Mockingbird BLB 0061
+4 Pearl of Wisdom BLB 0064
+1 Valley Floodcaller BLB 0079
+2 Waterspout Warden BLB 0080
+1 Bandit's Talent BLB 0083
+1 Hazel's Nocturne BLB 0097
+3 Huskburster Swarm BLB 0098
+3 Iridescent Vinelasher BLB 0099
+1 Persistent Marshstalker BLB 0104
+2 Sinister Monolith BLB 0113
+1 Starlit Soothsayer BLB 0115
+3 Wick, the Whorled Mind BLB 0120
+1 Agate Assault BLB 0122
+2 Alania's Pathmaker BLB 0123
+1 Artist's Talent BLB 0124
+1 Byway Barterer BLB 0129
+1 Hoarder's Overflow BLB 0141
+1 Might of the Meek BLB 0144
+4 Rabid Gnaw BLB 0147
+3 Reptilian Recruiter BLB 0149
+1 Valley Flamecaller BLB 0158
+1 Valley Rally BLB 0159
+1 Clifftop Lookout BLB 0168
+3 Druid of the Spade BLB 0170
+1 Heaped Harvest BLB 0175
+2 Mistbreath Elder BLB 0184
+2 Treeguard Duo BLB 0200
+1 Burrowguard Mentor BLB 0206
+1 Dreamdew Entrancer BLB 0211
+2 Finneas, Ace Archer BLB 0212
+2 Head of the Homestead BLB 0216
+3 Mind Drill Assailant BLB 0225
+1 Muerra, Trash Tactician BLB 0227
+4 Stormcatch Mentor BLB 0234
+1 Barkform Harvester BLB 0243
+2 Short Bow BLB 0248
+2 Tangle Tumbler BLB 0250
+1 Lilypad Village BLB 0255
+1 Mudflat Village BLB 0257
+1 Three Tree City BLB 0260
+1 Serra Redeemer BLB 0387
+2 Charmed Sleep BLB 0388
+1 Mind Spring BLB 0389
+3 Thieving Otter BLB 0390
+3 Flame Lash BLB 0391
+1 Colossification BLB 0392
+2 Giant Growth BLB 0393
+2 Rabid Bite BLB 0394
+1 Sword of Vengeance BLB 0395
+4 Blossoming Sands BLB 0396
+4 Swiftwater Cliffs BLB 0397
+1 Nettle Guard BLB 0023
+1 Repel Calamity BLB 0027
+1 Sonar Strike BLB 0032
+1 Calamitous Tide BLB 0043
+1 Long River Lurker BLB 0057
+1 Run Away Together BLB 0067
+1 Skyskipper Duo BLB 0071
+1 Thundertrap Trainer BLB 0078
+1 Diresight BLB 0091
+1 Early Winter BLB 0093
+1 Scales of Shale BLB 0110
+1 Conduct Electricity BLB 0130
+1 Harnesser of Storms BLB 0137
+1 Sazacap's Brew BLB 0151
+1 High Stride BLB 0176
+1 Sunshower Druid BLB 0195
+1 Plumecreed Mentor BLB 0228 (foil)
+1 Pond Prophet BLB 0229
+1 Starseer Mentor BLB 0233 (foil)
+1 Tempest Angler BLB 0235
+1 Uncharted Haven BLB 0261
+2 Amateur Hero SPE 0001
+1 Amazing Alliance SPE 0002
+1 MJ, Rising Star SPE 0003
+1 Spider-Man, Peter Parker SPE 0004
+1 Prowler, Misguided Mentor SPE 0017
+1 Spider-Man, Miles Morales SPE 0018
+2 Twisted Spider-Clone SPE 0019
+1 Venom Blast SPE 0020
