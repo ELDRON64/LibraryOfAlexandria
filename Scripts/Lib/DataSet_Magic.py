@@ -15,7 +15,9 @@
 #					# Card prices based on version
 #	'prices' : { SetName : { 'id':0, 'prices':[...] } }
 					# there id is the cardmarket card id
-# }
+#	}
+#	'images' : { SetName : '' }
+#	'art_crop' : { SetName : '' }
 #
 # You can get a specific card by the getitem [ ] operator or by the get_info function
 
@@ -154,15 +156,21 @@ class DataSet:
 		if ( SetName == 'ERRORCARD' ):
 			print ( cardeng['name'], "IS NOT PARSABLE" )
 			return 1
-
+		
 		try:
 			if cardeng [ 'oracle_id' ] in self.Cards:
 				## print ( 'new version of ', self.Cards[cardeng [ 'oracle_id' ]]['name']['en'], SetName )
 				self.Cards [ cardeng [ 'oracle_id' ] ] [ 'sets' ].append ( SetName )
 				self.Cards [ cardeng [ 'oracle_id' ] ] [ 'prices' ] [ SetName ] = { }
-				self.Cards [ cardeng [ 'oracle_id' ] ] [ 'images' ] [ SetName ] = cardeng['image_uris']['small']
 				self.Linker [ SetName ] = cardeng ['oracle_id']
 				self.__price_card ( cardeng, SetName )
+				try: ## add arts
+					self.Cards [ cardeng [ 'oracle_id' ] ] [ 'images' ] [ SetName ] = cardeng['image_uris']['large']
+					self.Cards [ cardeng [ 'oracle_id' ] ] [ 'art_crop' ] [ SetName ] = cardeng['image_uris']['art_crop']
+				except KeyError:
+					imm = cardeng['card_faces'][0]['image_uris']
+					self.Cards [ cardeng [ 'oracle_id' ] ] [ 'images' ] [ SetName ] = imm['large']
+					self.Cards [ cardeng [ 'oracle_id' ] ] [ 'art_crop' ] [ SetName ] = imm['art_crop']
 				return 0
 			else:
 				self.Cards [ cardeng [ 'oracle_id' ] ] = {
@@ -174,10 +182,26 @@ class DataSet:
 					'identity' : cardeng['color_identity'], # W
 					'cost' : [ 0,"" ], # cmc, {2}{W}
 					'prices' : { SetName : self.Cardmarker[0] },
-					'images': { SetName : cardeng['image_uris']['small'] }
+					'images' : { },
+					'art_crop': { }
 				}
-		except KeyError: ## lorwyin doblefaced shock lands error of no oracle_id
+		except KeyError:
+			print ( 'unkonw error' )
 			return 1
+
+		try:
+			self.Cards [ cardeng [ 'oracle_id' ] ] [ 'images' ] [ SetName ] = cardeng['image_uris']['large']
+			self.Cards [ cardeng [ 'oracle_id' ] ] [ 'art_crop' ] [ SetName ] = cardeng['image_uris']['art_crop']
+
+		except KeyError: ## lorwyin doblefaced shock lands error of no oracle_id
+			## assume it is double faced card
+			try:
+				imm = cardeng['card_faces'][0]['image_uris']
+				self.Cards [ cardeng [ 'oracle_id' ] ] [ 'images' ] [ SetName ] = imm['large']
+				self.Cards [ cardeng [ 'oracle_id' ] ] [ 'art_crop' ] [ SetName ] = imm['art_crop']
+			except KeyError:
+				print ( 'unkonwn card type' )
+				return 1
 		
 		## setting oracle and mana_cost
 		try: 
@@ -214,13 +238,21 @@ class DataSet:
 
 	def fetch ( self, Set = '' ): 
 		print ( 'Fetching set: ', Set )
-		landing = requests.get ( f'https://api.scryfall.com/sets/{Set}' )
+		headers = {
+			"User-Agent": "Collection Manager/1.1"
+		}
+		landing = requests.get ( 
+			f'https://api.scryfall.com/sets/{Set}',
+			headers=headers
+		)
 		if ( 'status' in landing ):
 			print ( f'SET {Set} NON EXISTANT' )
 			return 1
+		print ( f'"https://api.scryfall.com/sets/{Set}"' )
+		print ( landing.json ( ) )
 		
-		dataeng = requests.get ( landing.json () ['search_uri']).json ( )
-		dataita = requests.get ( f'https://api.scryfall.com/cards/search?q=set:{Set}%20lang:it&order=set&' ).json ( )
+		dataeng = requests.get ( landing.json () ['search_uri'], headers=headers ).json ( )
+		dataita = requests.get ( f'https://api.scryfall.com/cards/search?q=set:{Set}%20lang:it&order=set&', headers=headers ).json ( )
 
 		fetched_eng_data = { }
 		fetched_ita_data = { }
@@ -233,7 +265,7 @@ class DataSet:
 
 				if ( not dataita['has_more'] ):
 					break
-				dataita = requests.get ( dataita['next_page'] ).json ( )
+				dataita = requests.get ( dataita['next_page'], headers=headers ).json ( )
 		except KeyError:
 			print ( "no ita data" )
 		
@@ -244,7 +276,7 @@ class DataSet:
 
 			if ( not dataeng['has_more'] ):
 				break
-			dataeng = requests.get ( dataeng['next_page'] ).json ( )
+			dataeng = requests.get ( dataeng['next_page'], headers=headers ).json ( )
 
 		## add cards
 		for card in fetched_eng_data:

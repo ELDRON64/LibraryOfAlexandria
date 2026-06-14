@@ -3,9 +3,9 @@ import requests
 from tqdm import tqdm
 import os
 
-def FetchImageMagic ( SetName, coll:Collection ):
-	url = coll.CardInfo[SetName]['images'][SetName]
-	filepath = f'Data/Images/Magic/{SetName}.png'
+def FetchImageMagic ( SetName, data:DataSet, art_crop = False ):
+	url = data[SetName][ 'art_crop' if art_crop else 'images' ][SetName]
+	filepath = f'Data/Images/Magic/{'C ' if art_crop else ''}{SetName}.png'
 
 	if os.path.isfile ( filepath ):
 		return filepath
@@ -28,3 +28,8 @@ def FetchImageMagic ( SetName, coll:Collection ):
 
 	print ( 'Fetched image data' )
 	return filepath
+
+def FetchImage ( game = 'magic', *args ):
+	match game:
+		case 'magic':
+			FetchImageMagic ( *args )

@@ -5,6 +5,7 @@
         "SOS": "Data/Storage/Magic/Storage SOS.json",
         "TESTDATA": "Data/Storage/Magic/Storage TESTDATA.json",
         "ECL ENG": "Data/Storage/Magic/Storage ECL ENG.json",
+        "ECL CUBE": "Data/Storage/Magic/Storage ECL CUBE.json",
         "None": "Data/Storage/Magic/Storage None.json",
         "TRADE": "Data/Storage/Magic/Storage TRADE.json",
         "TRAD16": "Data/Storage/Magic/Storage TRAD16.json"

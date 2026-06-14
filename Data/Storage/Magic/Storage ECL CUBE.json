@@ -1,0 +1,357 @@
+{
+        "game": "Magic",
+        "cards": {
+                "ECL 0001": {
+                        "count": 4,
+                        "foil": 1
+                },
+                "ECL 0002": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0003": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0004": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0005": {
+                        "count": 3,
+                        "foil": 0
+                },
+                "ECL 0007": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0008": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "ECL 0010": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0011": {
+                        "count": 3,
+                        "foil": 1
+                },
+                "ECL 0012": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0014": {
+                        "count": 3,
+                        "foil": 0
+                },
+                "ECL 0015": {
+                        "count": 1,
+                        "foil": 1
+                },
+                "ECL 0016": {
+                        "count": 3,
+                        "foil": 0
+                },
+                "ECL 0017": {
+                        "count": 4,
+                        "foil": 1
+                },
+                "ECL 0018": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0019": {
+                        "count": 4,
+                        "foil": 2
+                },
+                "ECL 0021": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0022": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0023": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "ECL 0024": {
+                        "count": 4,
+                        "foil": 1
+                },
+                "ECL 0025": {
+                        "count": 2,
+                        "foil": 1
+                },
+                "ECL 0026": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0028": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "ECL 0029": {
+                        "count": 3,
+                        "foil": 1
+                },
+                "ECL 0030": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "ECL 0031": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "ECL 0032": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0033": {
+                        "count": 3,
+                        "foil": 0
+                },
+                "ECL 0034": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0035": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0036": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0037": {
+                        "count": 3,
+                        "foil": 0
+                },
+                "ECL 0038": {
+                        "count": 3,
+                        "foil": 0
+                },
+                "ECL 0039": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0040": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0041": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0042": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0043": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0044": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0045": {
+                        "count": 3,
+                        "foil": 0
+                },
+                "ECL 0048": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0049": {
+                        "count": 2,
+                        "foil": 1
+                },
+                "ECL 0050": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0051": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0053": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0054": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0055": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "ECL 0056": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0057": {
+                        "count": 1,
+                        "foil": 1
+                },
+                "ECL 0058": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "ECL 0062": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0063": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0064": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "ECL 0065": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0066": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0067": {
+                        "count": 4,
+                        "foil": 1
+                },
+                "ECL 0068": {
+                        "count": 3,
+                        "foil": 1
+                },
+                "ECL 0069": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "ECL 0070": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0072": {
+                        "count": 3,
+                        "foil": 0
+                },
+                "ECL 0073": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0075": {
+                        "count": 3,
+                        "foil": 0
+                },
+                "ECL 0076": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0077": {
+                        "count": 3,
+                        "foil": 0
+                },
+                "ECL 0078": {
+                        "count": 3,
+                        "foil": 0
+                },
+                "ECL 0079": {
+                        "count": 3,
+                        "foil": 0
+                },
+                "ECL 0080": {
+                        "count": 3,
+                        "foil": 0
+                },
+                "ECL 0081": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0082": {
+                        "count": 4,
+                        "foil": 1
+                },
+                "ECL 0083": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "ECL 0084": {
+                        "count": 4,
+                        "foil": 1
+                },
+                "ECL 0085": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0086": {
+                        "count": 3,
+                        "foil": 0
+                },
+                "ECL 0087": {
+                        "count": 4,
+                        "foil": 1
+                },
+                "ECL 0089": {
+                        "count": 4,
+                        "foil": 1
+                },
+                "ECL 0090": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "ECL 0091": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0092": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "ECL 0093": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0094": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0096": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0097": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "ECL 0099": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0100": {
+                        "count": 2,
+                        "foil": 0
+                },
+                "ECL 0101": {
+                        "count": 4,
+                        "foil": 0
+                },
+                "ECL 0102": {
+                        "count": 1,
+                        "foil": 1
+                },
+                "ECL 0104": {
+                        "count": 1,
+                        "foil": 0
+                },
+                "ECL 0105": {
+                        "count": 1,
+                        "foil": 0
+                }
+        }
+}

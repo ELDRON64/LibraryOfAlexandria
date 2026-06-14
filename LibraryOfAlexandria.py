@@ -21,10 +21,7 @@ def StartSubScript ( name:str ):
 	thread.start()
 	pass
 
-tk.Button ( Root, text = "Mod Cards in Storages", command = lambda : StartSubScript ( 'ModCards' ) ).pack ( )
-tk.Button ( Root, text = "Valutate", command = lambda : StartSubScript ( 'ValutateCards' ) ).pack ( )
-tk.Button ( Root, text = "Create a Sell List", command = lambda : StartSubScript ( 'SellList' ) ).pack ( )
-tk.Button ( Root, text = "Create a Buy List", command = lambda : StartSubScript ( 'BuyList' ) ).pack ( )
+tk.Button ( Root, text = "Access Storage", command = lambda : StartSubScript ( 'ModCards' ) ).pack ( )
 tk.Button ( Root, text = "Search", command = lambda : StartSubScript ( 'SearchCollection' ) ).pack ( )
 tk.Button ( Root, text = "Update Prices", command = lambda : StartSubScript ( 'UpdateCardmarketPrices' ) ).pack ( )
 

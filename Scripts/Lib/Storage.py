@@ -7,6 +7,7 @@ import json
 # ------------------------------------------------------------- #
 # This file gives an interface to acces the individual storages #
 # ------------------------------------------------------------- #
+# Note that the count includes the foil so 'count' = 'foil' + 'non-foil' 
 
 class Storage:
 	Cards = {}
@@ -131,7 +132,7 @@ class Storage:
 
 			if self.Cards [ name ] [ 'count' ] == 0:
 				del self.Cards [ name ]
-				return 'removed all'
+				return name
 			elif self.Cards [ name ] [ 'count' ] < 0:
 				self.Cards [ name ] [ 'count' ] += count
 				self.Cards [ name ] [ 'foil' ] += foil
@@ -141,7 +142,7 @@ class Storage:
 				self.Cards [ name ] [ 'foil' ] += foil
 				return f'removed to much foils {foil}'
 			else:
-				return 'removed succesfull'
+				return name
 		else:
 			return 'No such card'
 	def remove_number ( self, set, number ):
