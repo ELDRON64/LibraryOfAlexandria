@@ -61,21 +61,27 @@ class DataSet:
 			for card in Cardmarket['priceGuides']:
 				try:
 					self.Cardmarker[card['idProduct']] = {
-						"id": card['idProduct'],
-						"avg": card ["avg"],
-						"low": card ["low"],
-						"trend": card ["trend"],
-						"avg1": card ["avg1"],
-						"avg7": card ["avg7"],
-						"avg30": card ["avg30"],
-						"avg-foil": card ["avg-foil"],
-						"low-foil": card ["low-foil"],
-						"trend-foil": card ["trend-foil"],
-						"avg1-foil": card ["avg1-foil"],
-						"avg7-foil": card ["avg7-foil"],
-						"avg30-foil": card ["avg30-foil"]
+						"id": int ( card['idProduct'] ),
+						"avg": float ( card ["avg"] ),
+						"low": float ( card ["low"] ),
+						"trend": float ( card ["trend"] ),
+						"avg1": float ( card ["avg1"] ),
+						"avg7": float ( card ["avg7"] ),
+						"avg30": float ( card ["avg30"] ),
+						"avg-foil": float ( card ["avg-foil"] ),
+						"low-foil": float ( card ["low-foil"] ),
+						"trend-foil": float ( card ["trend-foil"] ),
+						"avg1-foil": float ( card ["avg1-foil"] ),
+						"avg7-foil": float ( card ["avg7-foil"] ),
+						"avg30-foil": float ( card ["avg30-foil"] )
 					}
 					parsed += 1
+				except TypeError:
+					# Custom things or not yet released
+					self.Cardmarker[card['idProduct']] = empty_item
+					self.Cardmarker[card['idProduct']]['id'] = card['idProduct']
+					errors += 1
+					pass
 				except KeyError:
 					# Custom things or not yet released
 					self.Cardmarker[card['idProduct']] = empty_item
@@ -320,7 +326,7 @@ class DataSet:
 				print ( 'This card does not exist', item )
 				return 0
 
-	def update ( self, carmarket_path ):
+	def update ( self, carmarket_path='Data/CardMarket/Carmarket_Magic.json' ):
 		self.__cardmarket_parse ( carmarket_path )
 		for card in self.Cards:
 			for setName in self.Cards [ card ] ['prices']:

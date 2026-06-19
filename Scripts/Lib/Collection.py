@@ -253,7 +253,7 @@ class Collection :
 		return 0
 
 	def update ( self ):
-		pass
+		self.CardInfo.update ( )
 
 if __name__ == '__main__':
 	C = Collection ( )

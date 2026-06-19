@@ -196,6 +196,7 @@ class GUI:
 		GUI.window.bind ( "<Control-KeyPress-r>", redo )
 
 		GUI.game = game
+		GUI.cards_per_page = 50
 
 		GUI.basic ( )
 		GUI.command ( )
@@ -232,6 +233,7 @@ class GUI:
 		GUI.command.log.configure ( state ='disabled' )
 
 	def cards_list ( ):
+		GUI.cards_list.page = 0
 		GUI.cards_list.search_query = tk.StringVar ( )
 		GUI.cards_list.search_box = ttk.Entry ( GUI.basic.cards_list, textvariable=GUI.cards_list.search_query )
 		GUI.cards_list.scrollcontainer = tk.Canvas ( GUI.basic.cards_list )
@@ -265,18 +267,42 @@ class GUI:
 		GUI.cards_list.search_box.pack ( fill='x' )
 		GUI.cards_list.scrollcontainer.pack ( side="left", fill="both", expand=True )
 		GUI.cards_list.scrollbar.pack ( side="right", fill="y" )
+		GUI.increment_value ( GUI.basic.cards_list, 180,798, '', page=True )
 
-	def increment_value ( canvas, x, y, card_name, dx = 70, dy = 20, foil = True ):
+	def display_page ( inc = 0 ):
+		print ( 'paging',inc )
+		GUI.cards_list.page += inc
+		if GUI.cards_list.page < 0:
+			GUI.cards_list.page = 0
+			return
+		if GUI.cards_list.page > len (cards.Cards) // GUI.cards_per_page:
+			GUI.cards_list.page -= 1
+			return
+
+		GUI.load_cards ( '-1' )
+
+		GUI.t1.config ( text = f'{GUI.cards_list.page}')
+
+
+	def increment_value ( canvas, x, y, card_name, dx = 70, dy = 20, foil = True, page = False ):
 		_canvas = tk.Canvas ( canvas, height=dy,width=dx )
 
-		up = lambda : processCommand ( '', f'{card_name} {'f' if foil else '' }1')
-		down = lambda : processCommand ( '', f'rm {card_name} {'f' if foil else '' }1')
+		if not page:
+			up = lambda : processCommand ( '', f'{card_name} {'f' if foil else '' }1')
+			down = lambda : processCommand ( '', f'rm {card_name} {'f' if foil else '' }1')
+		else:
+			up = lambda : GUI.display_page ( 1 )
+			down = lambda : GUI.display_page ( -1 )
 
 		b1 = tk.Button ( _canvas, text = '-', borderwidth=0, font=(("Courier New"), 30), command=down )
 		b2 = tk.Button ( _canvas, text = '+', borderwidth=0, font=(("Courier New"), 30), command=up )
 
-		if foil:
+		if foil and not page:
 			t1 = tk.Label ( _canvas, text = f'{cards[card_name]['foil']}', bg="#808080" )
+		elif page:
+			t1 = tk.Label ( _canvas, text = f'{GUI.cards_list.page}', bg="#808080" )
+			GUI.t1 = t1
+			print ( 'paged')
 		else:
 			t1 = tk.Label ( _canvas,
 		   			text = f'{cards[card_name]['count']-cards[card_name]['foil']}',
@@ -379,7 +405,10 @@ class GUI:
 		print ( f'reloading cards {query}')
 		for widget in GUI.cards_list.scrollelement.winfo_children ( ):
 			widget.destroy( )
-		for card in cards.Cards:
+
+		for i,card in enumerate ( cards.Cards ):
+			if not ( i > GUI.cards_list.page * GUI.cards_per_page and i < ( GUI.cards_list.page + 1 ) * GUI.cards_per_page ):
+				continue
 			name = f'{card} {card_info[card]['name']['en']}'
 			print ( name )
 			if query in name:
@@ -400,4 +429,6 @@ if answer:
 	cards.dump ( )
 
 card_info.dump ( )
+
+
 
